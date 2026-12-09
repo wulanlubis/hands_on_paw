@@ -1,0 +1,160 @@
+.kerangka {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.kepala {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #70a9ff96;
+  color: #000000;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  gap: 1rem;
+}
+
+.menu a.active {
+  font-weight: 600;
+}
+
+.menu a:hover {
+  text-decoration: none;;
+}
+
+.isi {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.kaki {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #dcdcdc;
+  color: #57606a;
+  font-size: 0.9rem;
+}
+
+.aksi {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.isi dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+}
+
+.isi dt {
+  font-weight: 600;
+}
+
+.isi dd {
+  margin: 0;
+}
+
+.daftar-kartu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.kartu {
+  padding: 1rem;
+  border: 0.5px solid #424249;
+  border-radius: 10px;
+}
+
+.kartu:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.kartu h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+}
+
+.kartu p {
+  margin: 0;
+  color: #054083;
+}
+
+.alat-koleksi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.alat-koleksi input,
+.alat-koleksi select {
+  padding: 0.75rem 1rem;
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 1.05rem;
+  background: #f9f9f9;
+}
+
+.alat-koleksi input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.alat-koleksi select {
+  min-width: 160px;
+  cursor: pointer;
+}
+
+.alat-koleksi input:focus,
+.alat-koleksi select:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.2);
+}
+
+.badge-kategori {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  background: #10069c;
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+.badge-kategori::before {
+  content: '· ';
+  margin-right: 0.25rem;
+}
+
+#kerangka utama {
+  background: #3d5e80;
+}
+
+#konten-utama {
+  min-height: 60vh;
+}
+
+#kaki-halaman {
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .kepala {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .daftar-kartu {
+    grid-template-columns: 1fr;
+  }
+}
