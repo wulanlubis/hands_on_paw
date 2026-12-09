@@ -3,12 +3,12 @@ from sqlalchemy.orm import Session
 from app.database import engine
 from app.models import Matkul
 
-KODE = "IF25-30001"
+KODE = "IF25-30002"
 
 with Session(engine) as db:
     if db.scalar(select(Matkul).where(Matkul.kode == KODE)) is None:
         db.add(Matkul(kode=KODE, nama="Keamanan Informasi", sks=3))
-        db.commit()
+        # db.commit()
         print("Mata kuliah ditambahkan")
     else:
         print("Mata kuliah sudah ada di database")
