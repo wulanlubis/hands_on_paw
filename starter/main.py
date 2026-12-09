@@ -73,7 +73,7 @@ def tambah(data: MatkulIn):
     return data
 
 
-# TODO 4
+# TODO 4 - PUT 
 @app.put("/matkul/{kode}", response_model=MatkulOut)
 def ubah(kode: str, data: MatkulIn):
     i = cari(kode)
